@@ -1,0 +1,38 @@
+# ROMs and game dumps
+*.nes
+*.fds
+*.unf
+*.unif
+*.sfc
+*.smc
+*.gb
+*.gbc
+*.gba
+*.zip
+*.7z
+
+# Videos and large media
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.webm
+
+# Save states and emulator data
+*.state
+*.bin
+*.srm
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Output
+out/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,47 @@
+{
+  "cleared": true,
+  "gp": 17685,
+  "gp_time": "4:54.265",
+  "rta": 17840,
+  "rta_time": "4:56.844",
+  "first_start_press_frame": 40,
+  "ctrl_start": 195,
+  "axe_frame": 17880,
+  "gap_vs_human_wr_frames": -2,
+  "deaths": [],
+  "illegal_lr": 0,
+  "illegal_ud": 0,
+  "max_powerup": 0,
+  "stage_durs": {
+    "1-1": 2290,
+    "1-2": 1495,
+    "4-1": 2603,
+    "4-2": 1349,
+    "8-1": 3046,
+    "8-2": 2143,
+    "8-3": 2101,
+    "8-4": 2658
+  },
+  "split_prng": {
+    "1-1": "82c3c641cd4ed4",
+    "1-2": "e720eeaf722cc8",
+    "4-1": "42fe7b87707e9e",
+    "4-2": "5d1fa59ad1e447",
+    "8-1": "06e0ed2cf6af42",
+    "8-2": "0cb2abce990436",
+    "8-3": "3a6c18c0f17092",
+    "8-4": "b6ddb00b6b7dab"
+  },
+  "r84_durs": {
+    "R1": 695,
+    "R2": 440,
+    "R3": 369,
+    "R4": 873,
+    "R5": 281
+  },
+  "ram_trace_sha256": "483e3a41b96beb021622d98d8f18bd978344fc9d5deec4cdd82988b79587aea2",
+  "input_frames": 17880,
+  "rom_sha256": "f61548fdf1670cffefcc4f0b7bdcdd9eaba0c226e3b74f8666071496988248de",
+  "inputs_sha256": "3b047fdc5b3cb5543df035f73d4dbf9be0f712f53a66dee686bb72a7066d6569",
+  "verified": true
+}
