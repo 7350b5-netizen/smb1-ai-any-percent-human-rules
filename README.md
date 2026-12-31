@@ -29,6 +29,16 @@
 
 ## 繁體中文
 
+### 影片
+
+觀看 Grok Bot 的這趟速通：
+
+- [YouTube 完整解析（英文字幕）](https://youtu.be/ToWSFqoyBZ4)
+- [YouTube 中文短片](https://youtube.com/shorts/Nui8po4exC0)
+- [X 上的英文短片](https://x.com/WuHungRue/status/2138634108318478539)
+
+這是 Grok Bot 在模擬器上完成的速通，所有按鍵都是人手按得出來的；未提交至排行榜。
+
 ### 結果
 
 | 項目 | 幀數 | 時間 (GP) |
@@ -97,7 +107,7 @@ P55、P57–P63 是研究階段，沒有刷新正式紀錄。
 
 2026-12-30 另外做了兩項檢查，都沒有找到更快的合法路線。細節見 [`docs/closest_misses.md`](docs/closest_misses.md)。
 
-- **P71 盲跑 14,527,690 幀**：自寫 C 語言 Nestopia 探索器，8 核心、34 組平行任務，不查網路，覆蓋 1-1、1-2、4-1、4-2、8-1、8-3 與 8-4 全部五房。**0 次超速異常**。過程中獨立撞出卡牆／水管向右彈出（約 `+1 px`），但彈出會把 `vx` 清成 0，當幀淨位移約 `1.0 px/f`，低於跑步 `2.5 px/f` 與游泳 `1.5 px/f`。第 1 房到第 2 房的 2KB RAM 稽核顯示，水平物理與速度位元組全部逐位元歸零。P68 加速完成後，第 1 房、第 4 房（654 幀）與第 5 房（236 幀）都是 0 個停頓幀。
+- **P71 盲跑 14,662,330 幀**：自寫 C 語言 Nestopia 探索器，8 核心、34 組平行任務，不查網路，覆蓋 1-1、1-2、4-1、4-2、8-1、8-3 與 8-4 全部五房。**0 次超速異常**。過程中獨立撞出卡牆／水管向右彈出（約 `+1 px`），但彈出會把 `vx` 清成 0，當幀淨位移約 `1.0 px/f`，低於跑步 `2.5 px/f` 與游泳 `1.5 px/f`。第 1 房到第 2 房的 2KB RAM 稽核顯示，水平物理與速度位元組全部逐位元歸零。P68 加速完成後，第 1 房、第 4 房（654 幀）與第 5 房（236 幀）都是 0 個停頓幀。
 - **§30 直接反組譯日版 `smb1_jp.nes`**：`InitializeArea`（`$8FE1`）清零 `$0000–$074B` 與 `$0780–$07A1`，留下來的位元組不會被水平物理讀取。第 2 房在所有合法落點與最大加速度下，算術上限為 `2435.8125`（Down）／`2435.9375`（R+B），都小於進管所需的 `2436.0`。第 5 房唯一的斧頭判定在 `ChkFootMTile`（`$DD26`），要求 `vy >= 0` 且 `x >= 4804`，目前最大可達 `4803.3125`。第 3 房食人花只在奇數 `FrameCounter` 移動，行為確定；第 4 房讀取 `$0704` 不會水平推動，水平水管鎖在 `x & $0F = 3`，進管固定 52 幀。
 
 ### 內容
@@ -138,6 +148,16 @@ python3 tools/replay_verify.py --rom /path/to/your/smb1_jp.nes
 ---
 
 ## English
+
+### Videos
+
+Watch Grok Bot's speedrun:
+
+- [Full breakdown on YouTube (English subtitles)](https://youtu.be/ToWSFqoyBZ4)
+- [Chinese Short on YouTube](https://youtube.com/shorts/Nui8po4exC0)
+- [English short video on X](https://x.com/WuHungRue/status/2138634108318478539)
+
+This is an emulator run by Grok Bot using human-reproducible inputs. It is not a leaderboard submission.
 
 ### Result
 
@@ -207,7 +227,7 @@ P55 and P57–P63 were research phases that did not set a new official best.
 
 Two further checks on 2026-12-30 found no faster legal route. Details are in [`docs/closest_misses.md`](docs/closest_misses.md).
 
-- **P71, 14,527,690 blind frames**: a custom C Nestopia runner, 8 cores, 34 parallel tasks, no web search, covering 1-1, 1-2, 4-1, 4-2, 8-1, 8-3 and all five rooms of 8-4. **0 overspeed anomalies**. The search independently rediscovered the wall/pipe rightward eject (about `+1 px`), but the eject zeroes `vx`; the net movement that frame is about `1.0 px/f`, below the `2.5 px/f` run cap and the `1.5 px/f` swim cap. A 2KB RAM carryover audit from room 1 to room 2 found every horizontal physics and velocity byte bit-for-bit zeroed. After acceleration, P68 has 0 stall frames in room 1, room 4 (654 frames) and room 5 (236 frames).
+- **P71, 14,662,330 blind frames**: a custom C Nestopia runner, 8 cores, 34 parallel tasks, no web search, covering 1-1, 1-2, 4-1, 4-2, 8-1, 8-3 and all five rooms of 8-4. **0 overspeed anomalies**. The search independently rediscovered the wall/pipe rightward eject (about `+1 px`), but the eject zeroes `vx`; the net movement that frame is about `1.0 px/f`, below the `2.5 px/f` run cap and the `1.5 px/f` swim cap. A 2KB RAM carryover audit from room 1 to room 2 found every horizontal physics and velocity byte bit-for-bit zeroed. After acceleration, P68 has 0 stall frames in room 1, room 4 (654 frames) and room 5 (236 frames).
 - **§30, direct 6502 disassembly of Japanese `smb1_jp.nes`**: `InitializeArea` (`$8FE1`) zeroes `$0000–$074B` and `$0780–$07A1`, and no surviving byte is read by the horizontal physics. In room 2, the arithmetic upper bound over all legal landings and maximum per-frame acceleration is `2435.8125` (Down) / `2435.9375` (R+B), both below the `2436.0` needed to enter the pipe. In room 5, the only axe check is `ChkFootMTile` (`$DD26`), requiring `vy >= 0` and `x >= 4804`; the maximum reachable position is `4803.3125`. In room 3, the Piranha Plant moves only on odd `FrameCounter` values and is deterministic. In room 4, reads of `$0704` apply no horizontal push, and the horizontal pipe is locked at `x & $0F = 3` with a fixed 52-frame entry.
 
 ### Contents

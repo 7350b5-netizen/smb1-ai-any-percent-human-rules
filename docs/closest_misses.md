@@ -34,7 +34,7 @@ Baseline: P68, 17,685 frames (4:54.265). Each row shows how far a stage or room 
 
 Two follow-up checks on 2026-12-30. The conclusion is unchanged: P68 remains 17,685 frames (4:54.265); no faster legal route was found.
 
-### P71：14,527,690 幀無偏第一性原理探索 / 14,527,690-frame unbiased first-principles exploration
+### P71：14,662,330 幀無偏第一性原理探索 / 14,662,330-frame unbiased first-principles exploration
 
 - 自寫的 C 語言 Nestopia 探索器，8 核心、34 組平行任務，全程不查網路。覆蓋 1-1、1-2、4-1、4-2、8-1、8-3，以及 8-4 全部五個房間。
 - 結果：**0 次超速異常**。
